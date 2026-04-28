@@ -1,20 +1,30 @@
-export default function Button({
-  children,
-  variant = "primary",
-  onClick,
-  className = "",
-  type = "button",
-}) {
-  const base = "px-8 py-3 rounded-full font-semibold transition-all duration-200 cursor-pointer";
-
-  const variants = {
-    primary: "bg-red-500 text-white hover:bg-red-600 shadow-lg shadow-red-200 dark:shadow-red-900",
-    outline: "border-2 border-red-500 text-red-500 hover:bg-red-500 hover:text-white bg-transparent",
-  };
-
+export function PrimaryButton({ children, onClick }) {
   return (
-    <button type={type} onClick={onClick} className={`${base} ${variants[variant]} ${className}`}>
+    <button
+      onClick={onClick}
+      className="px-8 py-3 rounded-full bg-red-500 text-white"
+    >
       {children}
     </button>
   );
+}
+
+export function OutlineButton({ children, onClick }) {
+  return (
+    <button
+      onClick={onClick}
+      className="px-8 py-3 rounded-full border-2 border-red-500 text-red-500"
+    >
+      {children}
+    </button>
+  );
+}
+
+
+export default function Button({ children, onClick, variant }) {
+  if (variant === "outline") {
+    return <OutlineButton onClick={onClick}>{children}</OutlineButton>;
+  }
+
+  return <PrimaryButton onClick={onClick}>{children}</PrimaryButton>;
 }

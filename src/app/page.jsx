@@ -1,11 +1,11 @@
 import Navbar from "@/components/layout/Navbar";
 import Features from "@/components/sections/Features";
 import Hero from "@/components/sections/Hero";
-import Pricing from "@/components/sections/Pricing";
 import Stats from "@/components/sections/Stats";
-import Network from "@/components/sections/Network";
-import Testimonials from "@/components/sections/Testimonials";
-import CTA from "@/components/sections/CTA";
+import CTA from "../components/sections/CTA";
+import Pricing from "../components/sections/Pricing";
+import { Network } from "lucide-react";
+import Testimonials from "../components/sections/Testimonials";
 import Footer from "@/components/layout/Footer";
 
 export default function Home() {
@@ -16,11 +16,11 @@ export default function Home() {
       <Stats />
       <Features />
       <Pricing />
-      <Network />
+      < Network />
       <Testimonials />
       <CTA />
       <Footer />
-      <div className="" />
+
     </main>
   );
 }

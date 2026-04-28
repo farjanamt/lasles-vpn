@@ -28,7 +28,7 @@ export default function CTA() {
   };
 
   return (
-    <section className="bg-white dark:bg-gray-900 py-20">
+    <section className="bg-white dark:bg-gray-900 ">
       <div className="max-w-6xl mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8 border border-gray-200 dark:border-gray-700 rounded-2xl px-10 py-10 shadow-sm">
           {/* Left */}

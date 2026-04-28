@@ -1,17 +1,14 @@
-import { ThemeProvider } from "@/context/ThemeContext";
 import "./globals.css";
 
 export const metadata = {
-  title: "Nexus — The Future of Workflow",
-  description: "A modern SaaS landing page",
+  title: "LaslesVPN",
+  description: "LaslesVPN is a modern VPN service",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
